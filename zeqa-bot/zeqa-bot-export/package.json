@@ -1,0 +1,13 @@
+{
+  "name": "zeqa-bot",
+  "version": "1.0.0",
+  "description": "Zeqa Bedfight Tiers ticket bot",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
